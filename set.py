@@ -52,3 +52,38 @@ c = a.difference(b)
 
 print(c)
 
+# Write a program to find the largest three number.
+
+a = int(input("Enter the first number: "))
+b = int(input("Enter thne second number: "))
+c = int (input("Enter the third number: "))
+
+if a > b and a > c:
+    print("The llargest number is: " , a)
+elif b > a and b > c:
+    print("The largest number is: " , b)
+else:
+    print("The largest number is: " , c)
+
+
+# Write a program to check whether a number is positive, negative or zero. 
+
+num = int(input("Enter a number : "))
+
+if num > 0:
+    print("The number is positive.")
+elif num < 0:
+    print("Thne number is negative .")
+else:
+    print("The number is zero .")
+
+# Write a program to find the factorial of a numeber.
+
+num = int(input("Enter a number:"))
+
+fact = 1
+
+for i in range(1, num + 1 ):
+     fact = fact * i
+print("Thne factorial of" , num , "is" , fact)
+
