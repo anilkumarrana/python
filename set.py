@@ -87,3 +87,43 @@ for i in range(1, num + 1 ):
      fact = fact * i
 print("Thne factorial of" , num , "is" , fact)
 
+
+# If else and elseif condition 
+# It is a conditional statement that allows you to execute different blocks of code
+# If statement is used to check a condition and execute a block of code if the condition is true.
+
+# else statement is used to execute a block of code if the condition is false.
+
+# elif statement is used to check multiple conditions and execute a block of code if one of the conditions is true.
+
+# Write a program to check whether a number is even or add.
+
+num = int(input("Enter a number :" ))
+
+if num % 2 == 0:
+    print("The number is even.")
+else:
+    print("The number is add.")
+
+# Write a program to check whether a number is prime or not.
+
+# Write a program to check score of a student and print the grade based on the score.
+
+subject01 = int(input("Enter thne number of marks in subject 01: "))
+subject02 = int(input("Enter the number of marks in subject o2:"))
+subject03 = int(input("Ente the number of marks in subject 03:"))
+
+total_marks = subject01 + subject02 + subject03
+average_makrs = total_marks / 3
+
+if average_makrs >= 90:
+    print("Congratulatioln ! Your grade is A.")
+elif average_makrs >= 80:
+    print("Congratulation ! Your grade is B.")
+elif average_makrs >= 70:
+    print("Congratulation ! Ypur grade is C.")
+elif average_makrs >= 60:
+    print("Your grade is D .")
+else:
+    print("Your grade is F. You have failed the exam . please try again.")
+    
