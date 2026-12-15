@@ -126,4 +126,40 @@ elif average_makrs >= 60:
     print("Your grade is D .")
 else:
     print("Your grade is F. You have failed the exam . please try again.")
-    
+
+
+
+
+# Print  function is used to diplay the output on the screen. It is a built-in function in python. It can take multiple arguments and print them on the screen. It can also take optional parameters like sep, end, file, flush etc.
+
+# variable is a container that is used to store data in python. It can be of different data types like int, float, str, list, tuple, set, dict etc. It can be  defineed by using the assignment operator (=) . Tne variable name should be a valid identfier and should not be a reserved keyword in python. It can be of any length and  can contain letters, digits and underscores. It should not start with a digit. 
+
+# There are many data types in python like int, float, str, list, tuple, set, dict etc. Each data type has its own properties and methods. It is important to choose the right data type for the right purpose.
+
+
+# Input function is used to take input from the user in python. It is a built-in function in python. It takes a string as an argument and displays it and wait for the user to enter the input. It returns the input as a string. It can also take optional parameters like prompt, end, file, flush etc.
+
+# Data types in python are used to define the type of data that a variable can hold. It is important to choose the right data type for the right purpose. The comman data types in python are int, float, str, list, tuple, set, dict etc. Each data type has its own properties and methods. It is impportant to choose the right data type.
+
+
+# Write a program to check whether a number is positive, negative or zero.
+num  = int(input("Enter a  number: "))
+
+if num > 0:
+    print("The number is positive.")
+elif num < 0:
+    print("The number is negative.")
+else:
+    print("The number is zero.")
+
+
+
+# Write a program for swapping two numbers.
+num1 = int(input("Enter the fist number:"))
+num2 = int(input("Enter the second number:"))
+
+temp = num1 
+num1 = num2
+num2 = temp
+
+print("After swapping the number are :" , num1 , num2)
